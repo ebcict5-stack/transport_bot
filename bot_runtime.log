@@ -1,0 +1,333 @@
+/home/g/ebc_transport_bot/transport_bot.py:1847: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conversation = ConversationHandler(
+✅ Database initialized successfully.
+
+====================================
+🚌 EBC TRANSPORT BOT
+====================================
+✅ Bot starting...
+🆔 Group ID: -5276641052
+🇪🇹 Timezone: Africa/Addis_Ababa
+🟢 OPEN : 12:00 AM
+🔴 CLOSE: 6:00 PM
+💾 Database: MySQL / transport
+📍 Destination: MySQL
+⏰ Travel Time: MySQL
+====================================
+
+🟢 Startup Sync: GROUP OPEN
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:837: PTBUserWarning: Tasks created via `Application.create_task` while the application is not running won't be automatically awaited!
+  self.create_task(self.process_error(error=exc, update=None))
+Task exception was never retrieved
+future: <Task finished name='Task-16' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-20' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-24' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-28' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-32' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-38' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-44' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-48' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-56' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-60' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-68' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-72' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-80' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-84' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-92' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-96' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-104' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-108' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-116' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-120' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-128' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-132' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-140' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-144' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-152' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+Task exception was never retrieved
+future: <Task finished name='Task-156' coro=<Application.stop() done, defined at /home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py:639> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "/home/g/Videos/ebc_transport_bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 663, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1918: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  guest_booking_conv = ConversationHandler(
+/home/g/Videos/ebc_transport_bot/transport_bot.py:1941: PTBUserWarning: If 'per_message=False', 'CallbackQueryHandler' will not be tracked for every message. Read this FAQ entry to learn more about the per_* settings: https://github.com/python-telegram-bot/python-telegram-bot/wiki/Frequently-Asked-Questions#what-do-the-per_-settings-in-conversationhandler-do.
+  booking_conv = ConversationHandler(
+✅ Database initialized successfully.
+====================================
+🚌 EBC TRANSPORT BOT STARTED
+====================================
+BOT ERROR: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running

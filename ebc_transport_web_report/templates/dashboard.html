@@ -1,0 +1,1197 @@
+<!doctype html>
+
+<html lang="{{ language }}">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport"
+          content="width=device-width,initial-scale=1">
+
+    <title>EBC Transport Report</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+
+        .report-navigation {
+            margin-bottom: 24px;
+            padding: 22px 24px 24px;
+        }
+
+        .report-links {
+            display: grid;
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .report-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            min-height: 52px;
+
+            padding: 0 18px;
+
+            border: 1px solid #173f46;
+            border-radius: 8px;
+
+            background: #fff;
+            color: #173f46;
+
+            text-decoration: none;
+
+            font-size: 15px;
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: all .18s ease;
+        }
+
+        .report-link:hover {
+            background: #f5f8f8;
+            color: #173f46;
+            transform: translateY(-1px);
+        }
+
+        .report-link.active {
+            background: #173f46;
+            color: #fff;
+            border-color: #173f46;
+            box-shadow:
+                0 5px 14px
+                rgba(23,63,70,.16);
+        }
+
+        .report-link.gold {
+            background: #e9b949;
+            color: #173f46;
+            border-color: #e9b949;
+        }
+
+        .report-link.gold:hover,
+        .report-link.gold.active {
+            background: #e9b949;
+            color: #173f46;
+            border-color: #e9b949;
+        }
+
+        .report-page {
+            display: none;
+        }
+
+        .report-page.active {
+            display: block;
+        }
+
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        /*
+         * Guest bookings now has 10 columns,
+         * so make the table wider.
+         */
+        .table-wrap table {
+            width: 100%;
+            min-width: 1200px;
+        }
+
+        .pagination {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            gap: 14px;
+
+            margin-top: 22px;
+            padding-top: 18px;
+
+            border-top: 1px solid #e3e9e9;
+        }
+
+        .pagination a {
+            display: inline-flex;
+            align-items: center;
+
+            min-height: 38px;
+
+            padding: 0 15px;
+
+            border: 1px solid #173f46;
+            border-radius: 6px;
+
+            background: #173f46;
+            color: #fff;
+
+            text-decoration: none;
+
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .pagination a:hover {
+            background: #e9b949;
+            color: #173f46;
+        }
+
+        .pagination span {
+            min-width: 82px;
+
+            text-align: center;
+
+            color: #526267;
+
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .form-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            min-height: 42px;
+
+            padding: 0 16px;
+
+            border: 1px solid #173f46;
+            border-radius: 6px;
+
+            background: #173f46;
+            color: #fff;
+
+            font: inherit;
+            font-weight: 700;
+
+            text-decoration: none;
+
+            white-space: nowrap;
+
+            cursor: pointer;
+        }
+
+        .form-action:hover {
+            background: #e9b949;
+            border-color: #e9b949;
+            color: #173f46;
+        }
+
+        .report-summary {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+
+            gap: 16px;
+
+            margin-top: 18px;
+        }
+
+        .report-summary .metric {
+            min-height: 130px;
+            padding: 16px 20px;
+        }
+
+        .report-summary .metric b {
+            margin: 7px 0 5px;
+            font-size: 32px;
+        }
+
+        .report-summary .metric small {
+            font-size: 11px;
+        }
+
+        .metric,
+        .panel {
+            background: #fff;
+
+            border: 1px solid #dce4e5;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 8px 22px
+                rgba(23,63,70,.10);
+        }
+
+        .metric {
+            padding: 20px 24px;
+
+            border-top: 4px solid #173f46;
+
+            min-height: 180px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+        }
+
+        .metric.accent {
+            border-top-color: #e9b949;
+        }
+
+        .metric span,
+        .metric small {
+            display: block;
+            color: #68767a;
+        }
+
+        .metric b {
+            display: block;
+
+            margin: 10px 0 8px;
+
+            font-family: Georgia, serif;
+
+            font-size: 38px;
+
+            line-height: 1;
+
+            color: #173f46;
+        }
+
+        .metric small {
+            font-size: 12px;
+        }
+
+
+        /*
+         * PHONE NUMBER COLUMNS
+         */
+        .user-phone-cell {
+            font-weight: 700;
+            color: #173f46;
+            white-space: nowrap;
+        }
+
+        .guest-phone-cell {
+            color: #526267;
+            white-space: nowrap;
+        }
+
+
+        @media(max-width:700px) {
+
+            .report-links,
+            .report-summary {
+                grid-template-columns: 1fr;
+            }
+
+            .report-link {
+                width: 100%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="brand">
+
+        <span class="brand-mark">
+            EBC
+        </span>
+
+        <div>
+
+            <p class="eyebrow">
+                {{ text.operations }}
+            </p>
+
+            <h1>
+                EBC Transport
+            </h1>
+
+            <small>
+                {{ generated_at }}
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="header-actions">
+
+        <a class="language"
+           href="{{ url_for(
+                'dashboard',
+                lang='am'
+                    if language == 'en'
+                    else 'en',
+                start_date=start_date,
+                end_date=end_date,
+                travel_time=travel_time,
+                destination=destination,
+                q=query,
+                guest_phone_number=
+                    guest_phone_number,
+                report=report
+           ) }}">
+
+            {{ text.language }}
+
+        </a>
+
+
+        <a class="logout"
+           href="{{ url_for('logout') }}">
+
+            {{ text.logout }}
+
+        </a>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+    <!-- ====================================================
+         REPORT SELECTOR
+    ===================================================== -->
+
+    <section class="panel report-navigation">
+
+        <nav class="report-links"
+             aria-label="Reports">
+
+
+            <a
+                class="
+                    report-link
+                    {% if report == 'bookings' %}
+                        active
+                    {% endif %}
+                "
+
+                href="{{ url_for(
+                    'dashboard',
+                    lang=language,
+                    start_date=start_date,
+                    end_date=end_date,
+                    travel_time=travel_time,
+                    destination=destination,
+                    q=query,
+                    guest_phone_number=
+                        guest_phone_number,
+                    report='bookings'
+                ) }}">
+
+                📋
+                {{ text.transport_bookings }}
+
+            </a>
+
+
+            <a
+                class="
+                    report-link
+                    gold
+                    {% if report == 'guest-bookings' %}
+                        active
+                    {% endif %}
+                "
+
+                href="{{ url_for(
+                    'dashboard',
+                    lang=language,
+                    start_date=start_date,
+                    end_date=end_date,
+                    travel_time=travel_time,
+                    destination=destination,
+                    q=query,
+                    guest_phone_number=
+                        guest_phone_number,
+                    report='guest-bookings'
+                ) }}">
+
+                👥
+                {{ text.guest_bookings }}
+
+            </a>
+
+        </nav>
+
+
+        <div class="report-summary">
+
+
+            {% if report == 'guest-bookings' %}
+
+
+            <div class="metric">
+
+                <span>
+                    {{ text.guest_total }}
+                </span>
+
+                <b>
+                    {{ stats.guest_total or 0 }}
+                </b>
+
+            </div>
+
+
+            <div class="metric accent">
+
+                <span>
+                    {{ text.guest_bookings }}
+                </span>
+
+                <b>
+                    {{ stats.guest_booked or 0 }}
+                </b>
+
+            </div>
+
+
+            {% else %}
+
+
+            <div class="metric">
+
+                <span>
+                    {{ text.total }}
+                </span>
+
+                <b>
+                    {{ stats.total or 0 }}
+                </b>
+
+            </div>
+
+
+            <div class="metric accent">
+
+                <span>
+                    {{ text.booked }}
+                </span>
+
+                <b>
+                    {{ stats.booked or 0 }}
+                </b>
+
+            </div>
+
+
+            {% endif %}
+
+        </div>
+
+    </section>
+
+
+    <!-- ====================================================
+         FILTER
+    ===================================================== -->
+
+    <section class="panel filters">
+
+        <form method="get">
+
+
+            <input
+                type="hidden"
+                name="lang"
+                value="{{ language }}"
+            >
+
+
+            <input
+                type="hidden"
+                name="report"
+                value="{{ report }}"
+            >
+
+
+            <label>
+
+                {{ text.date_range }}
+
+
+                <select name="period">
+
+                    <option
+                        value="all"
+
+                        {% if date_period == 'all' %}
+                            selected
+                        {% endif %}
+                    >
+
+                        {{ text.all_time }}
+
+                    </option>
+
+
+                    <option
+                        value="today"
+
+                        {% if date_period == 'today' %}
+                            selected
+                        {% endif %}
+                    >
+
+                        {{ text.today }}
+
+                    </option>
+
+                </select>
+
+            </label>
+
+
+            {% if report == 'guest-bookings' %}
+
+
+            <label>
+
+                {{ text.user_phone_number }}
+
+
+                <input
+                    type="tel"
+                    name="guest_phone_number"
+                    value="{{ guest_phone_number }}"
+                    placeholder="{{ text.user_phone_number }}"
+                >
+
+            </label>
+
+
+            {% endif %}
+
+
+            {% if report == 'bookings' %}
+
+
+            <label>
+
+                {{ text.travel_time }}
+
+
+                <select name="travel_time">
+
+                    <option value="">
+                        {{ text.all }}
+                    </option>
+
+
+                    {% for item in travel_times %}
+
+                    <option
+                        value="{{ item }}"
+
+                        {% if item == travel_time %}
+                            selected
+                        {% endif %}
+                    >
+
+                        {{ item }}
+
+                    </option>
+
+                    {% endfor %}
+
+                </select>
+
+            </label>
+
+
+            <label>
+
+                {{ text.destination }}
+
+
+                <select name="destination">
+
+                    <option value="">
+                        {{ text.all }}
+                    </option>
+
+
+                    {% for item in destinations %}
+
+                    <option
+                        value="{{ item }}"
+
+                        {% if item == destination %}
+                            selected
+                        {% endif %}
+                    >
+
+                        {{ item }}
+
+                    </option>
+
+                    {% endfor %}
+
+                </select>
+
+            </label>
+
+
+            {% endif %}
+
+
+            <button
+                class="primary"
+                type="submit"
+            >
+
+                {{ text.apply }}
+
+            </button>
+
+
+            <a
+                class="form-action"
+
+                href="{{ url_for(
+                    'export_pdf',
+                    lang=language,
+                    start_date=start_date,
+                    end_date=end_date,
+                    travel_time=travel_time,
+                    destination=destination,
+                    q=query,
+                    guest_phone_number=
+                        guest_phone_number,
+                    report=report
+                ) }}"
+            >
+
+                {{ text.pdf }}
+
+            </a>
+
+
+            <button
+                class="form-action"
+                type="button"
+                onclick="window.print()"
+            >
+
+                {{ text.print }}
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ====================================================
+         NORMAL BOOKINGS
+    ===================================================== -->
+
+    <section
+        id="bookingsReport"
+
+        class="
+            panel
+            tablewrap
+            report-page
+
+            {% if report == 'bookings' %}
+                active
+            {% endif %}
+        "
+    >
+
+
+        <h3>
+            {{ text.bookings }}
+        </h3>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            #
+                        </th>
+
+                        <th>
+                            {{ text.full_name }}
+                        </th>
+
+                        <th>
+                            {{ text.phone_number }}
+                        </th>
+
+                        <th>
+                            {{ text.department }}
+                        </th>
+
+                        <th>
+                            {{ text.destination }}
+                        </th>
+
+                        <th>
+                            {{ text.travel_time }}
+                        </th>
+
+                        <th>
+                            {{ text.travel_date }}
+                        </th>
+
+                        <th>
+                            {{ text.booking_time }}
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                {% for row in rows %}
+
+
+                    <tr>
+
+                        <td>
+                            {{ row.id }}
+                        </td>
+
+                        <td>
+                            {{ row.full_name }}
+                        </td>
+
+                        <td>
+                            {{ row.phone_number or '' }}
+                        </td>
+
+                        <td>
+                            {{ row.department or '' }}
+                        </td>
+
+                        <td>
+                            {{ row.destination or '' }}
+                        </td>
+
+                        <td>
+                            {{ row.travel_time or '' }}
+                        </td>
+
+                        <td>
+                            {{ row.travel_date or '' }}
+                        </td>
+
+                        <td>
+                            {{ row.booking_time or '' }}
+                        </td>
+
+                    </tr>
+
+
+                {% else %}
+
+
+                    <tr>
+
+                        <td
+                            colspan="8"
+                            class="empty"
+                        >
+
+                            {{ text.empty }}
+
+                        </td>
+
+                    </tr>
+
+
+                {% endfor %}
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        {% if total_pages > 1 %}
+
+
+        <nav
+            class="pagination"
+            aria-label="{{ text.page }}"
+        >
+
+
+            {% if page > 1 %}
+
+
+            <a
+                href="{{ url_for(
+                    'dashboard',
+                    lang=language,
+                    start_date=start_date,
+                    end_date=end_date,
+                    travel_time=travel_time,
+                    destination=destination,
+                    q=query,
+                    guest_phone_number=
+                        guest_phone_number,
+                    page=page-1,
+                    report='bookings'
+                ) }}"
+            >
+
+                {{ text.previous }}
+
+            </a>
+
+
+            {% endif %}
+
+
+            <span>
+
+                {{ text.page }}
+                {{ page }}
+                /
+                {{ total_pages }}
+
+            </span>
+
+
+            {% if page < total_pages %}
+
+
+            <a
+                href="{{ url_for(
+                    'dashboard',
+                    lang=language,
+                    start_date=start_date,
+                    end_date=end_date,
+                    travel_time=travel_time,
+                    destination=destination,
+                    q=query,
+                    guest_phone_number=
+                        guest_phone_number,
+                    page=page+1,
+                    report='bookings'
+                ) }}"
+            >
+
+                {{ text.next }}
+
+            </a>
+
+
+            {% endif %}
+
+
+        </nav>
+
+
+        {% endif %}
+
+    </section>
+
+
+    <!-- ====================================================
+         GUEST BOOKINGS
+    ===================================================== -->
+
+    <section
+        id="guestBookingsReport"
+
+        class="
+            panel
+            tablewrap
+            report-page
+
+            {% if report == 'guest-bookings' %}
+                active
+            {% endif %}
+        "
+    >
+
+
+        <h3>
+            {{ text.guest_bookings }}
+        </h3>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            #
+                        </th>
+
+
+                        <th>
+                            {{ text.full_name }}
+                        </th>
+
+
+                        <!-- guest_bookings.phone_number -->
+
+                        <th>
+                            {{ text.phone_number }}
+                        </th>
+
+
+                        <th>
+                            {{ text.destination }}
+                        </th>
+
+
+                        <th>
+                            {{ text.booking_day }}
+                        </th>
+
+
+                        <th>
+                            {{ text.arrival_time }}
+                        </th>
+
+
+                        <th>
+                            {{ text.return_time }}
+                        </th>
+
+
+                        <!-- users.phone_number -->
+
+                        <th>
+                            {{ text.user_phone_number }}
+                        </th>
+
+
+                        <th>
+                            {{ text.created_at }}
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                {% for guest in guest_rows %}
+
+
+                    <tr>
+
+
+                        <td>
+                            {{ guest.id }}
+                        </td>
+
+
+                        <td>
+                            {{ guest.full_name or '' }}
+                        </td>
+
+
+                        <!--
+                            GUEST PHONE
+
+                            guest_bookings.phone_number
+                        -->
+
+                        <td class="guest-phone-cell">
+
+                            {{ guest.phone_number or '' }}
+
+                        </td>
+
+
+                        <td>
+                            {{ guest.destination or '' }}
+                        </td>
+
+
+                        <td>
+                            {{ guest.booking_day or '' }}
+                        </td>
+
+
+                        <td>
+                            {{ guest.arrival_time or '' }}
+                        </td>
+
+
+                        <td>
+                            {{ guest.return_time or '' }}
+                        </td>
+
+
+                        <!--
+                            AUTOMATIC USER PHONE
+
+                            users.phone_number
+                        -->
+
+                        <td class="user-phone-cell">
+
+                            {{ guest.user_phone_number or '' }}
+
+                        </td>
+
+
+                        <td>
+                            {{ guest.created_at or '' }}
+                        </td>
+
+
+                    </tr>
+
+
+                {% else %}
+
+
+                    <tr>
+
+                        <td
+                            colspan="9"
+                            class="empty"
+                        >
+
+                            {{ text.empty }}
+
+                        </td>
+
+                    </tr>
+
+
+                {% endfor %}
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        {% if guest_total_pages > 1 %}
+
+
+        <nav
+            class="pagination"
+            aria-label="{{ text.page }}"
+        >
+
+
+            {% if guest_page > 1 %}
+
+
+            <a
+                href="{{ url_for(
+                    'dashboard',
+                    lang=language,
+                    start_date=start_date,
+                    end_date=end_date,
+                    travel_time=travel_time,
+                    destination=destination,
+                    q=query,
+                    guest_phone_number=
+                        guest_phone_number,
+                    guest_page=guest_page-1,
+                    report='guest-bookings'
+                ) }}"
+            >
+
+                {{ text.previous }}
+
+            </a>
+
+
+            {% endif %}
+
+
+            <span>
+
+                {{ text.page }}
+                {{ guest_page }}
+                /
+                {{ guest_total_pages }}
+
+            </span>
+
+
+            {% if guest_page < guest_total_pages %}
+
+
+            <a
+                href="{{ url_for(
+                    'dashboard',
+                    lang=language,
+                    start_date=start_date,
+                    end_date=end_date,
+                    travel_time=travel_time,
+                    destination=destination,
+                    q=query,
+                    guest_phone_number=
+                        guest_phone_number,
+                    guest_page=guest_page+1,
+                    report='guest-bookings'
+                ) }}"
+            >
+
+                {{ text.next }}
+
+            </a>
+
+
+            {% endif %}
+
+
+        </nav>
+
+
+        {% endif %}
+
+    </section>
+
+
+</main>
+
+
+</body>
+
+</html>

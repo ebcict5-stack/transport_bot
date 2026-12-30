@@ -1,0 +1,9 @@
+.report-navigation h3{margin:0 0 8px}
+.report-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
+.report-link{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 18px;border-radius:6px;background:#123c46;color:#fff;text-decoration:none;font-size:14px;font-weight:bold}
+.report-link:hover{background:#20515c}
+.report-link.gold{background:#e8b735;color:#102b35}
+.report-link.gold:hover{background:#f0c54e}
+.report-link:focus-visible{outline:3px solid #e8b735;outline-offset:2px}
+html{scroll-behavior:smooth}
+#bookings,#guest-bookings{scroll-margin-top:24px}
